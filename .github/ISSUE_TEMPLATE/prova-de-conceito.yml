@@ -1,0 +1,26 @@
+name: Prova de conceito
+description: Teste técnico de uma tecnologia, biblioteca ou equipamento, antes de o projeto depender dela
+type: Prova de conceito
+assignees: [LucasSiedschlag]
+projects: ["autecjoi/1"]
+body:
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto
+    validations:
+      required: true
+  - type: textarea
+    id: pergunta
+    attributes:
+      label: Pergunta
+      description: A pergunta que o trabalho responde
+    validations:
+      required: true
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Pronto quando
+      value: "- [ ] "
+    validations:
+      required: true
